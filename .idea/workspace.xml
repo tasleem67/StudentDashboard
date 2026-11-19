@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="2135dcfb-68e3-42a6-9a73-19676c25e292" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.idea/StudentDashboard.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/main.py" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Python Script" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.0" />
+      <entry key="S5" value="1.0000000011261139" />
+      <entry key="S10" value="1.0000335576217443" />
+      <entry key="S30" value="1.032255000885199" />
+      <entry key="S60" value="1.1795967730367085" />
+      <entry key="M2" value="1.4237885947459046" />
+      <entry key="M5" value="1.7093485834782158" />
+      <entry key="M10" value="1.8422283440244787" />
+      <entry key="M15" value="1.8918392228837364" />
+      <entry key="M30" value="1.9443723962948813" />
+      <entry key="H1" value="1.9717882466334327" />
+      <entry key="H2" value="1.9857932068306376" />
+      <entry key="H4" value="1.9928711934740768" />
+      <entry key="D1" value="1.9988083209676903" />
+      <entry key="W1" value="1.9998296731292156" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="0.0" />
+      <entry key="S10" value="0.0" />
+      <entry key="S30" value="0.0" />
+      <entry key="S60" value="0.0" />
+      <entry key="M2" value="0.0" />
+      <entry key="M5" value="0.0" />
+      <entry key="M10" value="0.0" />
+      <entry key="M15" value="0.0" />
+      <entry key="M30" value="0.0" />
+      <entry key="H1" value="0.0" />
+      <entry key="H2" value="0.0" />
+      <entry key="H4" value="0.0" />
+      <entry key="D1" value="0.0" />
+      <entry key="W1" value="0.0" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.5321850912266799" />
+      <entry key="MS500" value="0.88148015790717" />
+      <entry key="S2" value="0.9689539448887403" />
+      <entry key="S5" value="0.9874639611168509" />
+      <entry key="S10" value="0.9937392772802742" />
+      <entry key="S30" value="1.027923800979668" />
+      <entry key="S60" value="1.1722240281237382" />
+      <entry key="M2" value="1.4157373378936304" />
+      <entry key="M5" value="1.704072524452207" />
+      <entry key="M10" value="1.8391104387090709" />
+      <entry key="M15" value="1.8896410374678483" />
+      <entry key="M30" value="1.943209952802655" />
+      <entry key="H1" value="1.9711904868435925" />
+      <entry key="H2" value="1.9854901018884492" />
+      <entry key="H4" value="1.9927185732319495" />
+      <entry key="D1" value="1.9987827349732148" />
+      <entry key="W1" value="1.9998260143182103" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "associatedIndex": 0,
+  "fromUser": false
+}]]></component>
+  <component name="ProjectId" id="3MK7thgKXrUkNpUqqP7TI6Ga0zW" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Python.main.executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "git-widget-placeholder": "master",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "python.packages.toolwindow.project.migrated.to.right.top.v2": "true"
+  }
+}]]></component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-python-sdk-34611be1ca5a-e0583fc556d1-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-263.7307.206" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="2135dcfb-68e3-42a6-9a73-19676c25e292" name="Changes" comment="" />
+      <created>1795087622272</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1795087622272</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>
