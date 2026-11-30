@@ -1,10 +1,25 @@
-StudentName="tasleem"
-StudentAge="18"
-StudentAttendance="100%"
-print("======================")
-print("StudentDashBoard")
-print("======================")
-print(StudentName)
-print(StudentAge)
-print(StudentAttendance)
-print("StudentDashBoardcreatedSuccesfully")
+print("=========================")
+print(   "Student dashboard"   )
+print("=========================")
+
+Studentid= int(input("Enter student ID: "))
+Studentname= input("Enter your name: ")
+Subject1=input("Enter your subject1: ")
+Subject2=input("Enter your subject2: ")
+Subject3=input("Enter your subject3: ")
+NumofHrspersubject1=int(input("Enter no. of hrs per subject1: "))
+NumofHrspersubject2=int(input("Enter no. of hrs per subject2: "))
+NumofHrspersubject3=int(input("Enter no. of hrs per subject3: "))
+Totalhrspersubject='NumofHrspersubject1+NumofHrspersubject2+NumofHrspersubject3'
+averagehrspersubject=Totalhrspersubject/3
+
+print("==================================")
+print("Student ID: ", Studentid)
+print("Student Name: ", Studentname)
+print("Subject1: ", Subject1)
+print("Subject2: ", Subject2)
+print("Subject3: ", Subject3)
+print("NumofHrspersubject1: ", NumofHrspersubject1)
+print("NumogHrspersubject2: ", NumofHrspersubject2)
+print("NumofHrspersubject3: ", NumofHrspersubject3)
+print("totalHrspersubject:", NumofHrspersubject1+NumofHrspersubject2+NumofHrspersubject3)

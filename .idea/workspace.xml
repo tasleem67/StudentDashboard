@@ -4,13 +4,9 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="2135dcfb-68e3-42a6-9a73-19676c25e292" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.idea/StudentDashboard.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/main.py" afterDir="false" />
+    <list default="true" id="2135dcfb-68e3-42a6-9a73-19676c25e292" name="Changes" comment="initial commit">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/main.py" beforeDir="false" afterPath="$PROJECT_DIR$/main.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -27,25 +23,37 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;tasleem67&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/tasleem67/StudentDashboard.git&quot;,
+    &quot;accountId&quot;: &quot;d1d8ee37-ecc5-467d-a654-a6f6efcacec9&quot;
+  }
+}</component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.0" />
-      <entry key="S2" value="1.0" />
-      <entry key="S5" value="1.0000000011261139" />
-      <entry key="S10" value="1.0000335576217443" />
-      <entry key="S30" value="1.032255000885199" />
-      <entry key="S60" value="1.1795967730367085" />
-      <entry key="M2" value="1.4237885947459046" />
-      <entry key="M5" value="1.7093485834782158" />
-      <entry key="M10" value="1.8422283440244787" />
-      <entry key="M15" value="1.8918392228837364" />
-      <entry key="M30" value="1.9443723962948813" />
-      <entry key="H1" value="1.9717882466334327" />
-      <entry key="H2" value="1.9857932068306376" />
-      <entry key="H4" value="1.9928711934740768" />
-      <entry key="D1" value="1.9988083209676903" />
-      <entry key="W1" value="1.9998296731292156" />
+      <entry key="MS100" value="1.0000000039930632" />
+      <entry key="MS500" value="1.0247085011488892" />
+      <entry key="S2" value="1.7692793923116423" />
+      <entry key="S5" value="2.7113451901269565" />
+      <entry key="S10" value="3.259283927780759" />
+      <entry key="S30" value="3.7278559972360217" />
+      <entry key="S60" value="3.876654999917785" />
+      <entry key="M2" value="4.09663738787876" />
+      <entry key="M5" value="4.697440426844103" />
+      <entry key="M10" value="5.186259682111686" />
+      <entry key="M15" value="5.4124946215697625" />
+      <entry key="M30" value="5.680972380967888" />
+      <entry key="H1" value="5.833586428186213" />
+      <entry key="H2" value="5.914989657297614" />
+      <entry key="H4" value="5.9570337113327305" />
+      <entry key="D1" value="5.992774020353242" />
+      <entry key="W1" value="5.998966115328284" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
@@ -67,50 +75,50 @@
       <entry key="W1" value="0.0" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.5321850912266799" />
-      <entry key="MS500" value="0.88148015790717" />
-      <entry key="S2" value="0.9689539448887403" />
-      <entry key="S5" value="0.9874639611168509" />
-      <entry key="S10" value="0.9937392772802742" />
-      <entry key="S30" value="1.027923800979668" />
-      <entry key="S60" value="1.1722240281237382" />
-      <entry key="M2" value="1.4157373378936304" />
-      <entry key="M5" value="1.704072524452207" />
-      <entry key="M10" value="1.8391104387090709" />
-      <entry key="M15" value="1.8896410374678483" />
-      <entry key="M30" value="1.943209952802655" />
-      <entry key="H1" value="1.9711904868435925" />
-      <entry key="H2" value="1.9854901018884492" />
-      <entry key="H4" value="1.9927185732319495" />
-      <entry key="D1" value="1.9987827349732148" />
-      <entry key="W1" value="1.9998260143182103" />
+      <entry key="MS100" value="0.9201876543764336" />
+      <entry key="MS500" value="1.0078751209079286" />
+      <entry key="S2" value="1.7620821804023652" />
+      <entry key="S5" value="2.7068860659977685" />
+      <entry key="S10" value="3.256589173139431" />
+      <entry key="S30" value="3.72682375787555" />
+      <entry key="S60" value="3.8760185344967284" />
+      <entry key="M2" value="4.0954188414279304" />
+      <entry key="M5" value="4.695089649903349" />
+      <entry key="M10" value="5.184172551402058" />
+      <entry key="M15" value="5.410805447305009" />
+      <entry key="M30" value="5.679946097909785" />
+      <entry key="H1" value="5.833020605420681" />
+      <entry key="H2" value="5.914692557856391" />
+      <entry key="H4" value="5.956881479797792" />
+      <entry key="D1" value="5.992748125256392" />
+      <entry key="W1" value="5.998962403059732" />
     </decayedShown>
   </component>
-  <component name="ProjectColorInfo"><![CDATA[{
-  "associatedIndex": 0,
-  "fromUser": false
-}]]></component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 0,
+  &quot;fromUser&quot;: false
+}</component>
   <component name="ProjectId" id="3MK7thgKXrUkNpUqqP7TI6Ga0zW" />
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "Python.main.executor": "Run",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "git-widget-placeholder": "master",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm",
-    "python.packages.toolwindow.project.migrated.to.right.top.v2": "true"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;Python.main.executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;python.packages.toolwindow.project.migrated.to.right.top.v2&quot;: &quot;true&quot;
   }
-}]]></component>
+}</component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
@@ -126,9 +134,22 @@
       <option name="presentableId" value="Default" />
       <updated>1795087622272</updated>
     </task>
+    <task id="LOCAL-00001" summary="initial commit">
+      <option name="closed" value="true" />
+      <created>1795088600290</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1795088600290</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="initial commit" />
+    <option name="LAST_COMMIT_MESSAGE" value="initial commit" />
   </component>
 </project>
