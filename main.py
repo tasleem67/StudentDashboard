@@ -612,13 +612,33 @@ def pie_chart(students):
     plt.show()
 
 # Data Visualization submenu
+def student_study_hours_histogram(students):
+    study_hours = []
+    for student in students:
+        if student.total_hours is not None:
+            study_hours.append(student.total_hours)
+    if len(study_hours) == 0:
+        print("No study hour data available!")
+        return
+    plt.figure(figsize=(8, 5))
+    plt.hist(study_hours, bins=5, edgecolor='black')
+    plt.title("Student Study Hours Distribution")
+    plt.xlabel("Study Hours")
+    plt.ylabel("Number of Students")
+
+    plt.grid(axis='y')
+
+    plt.show()
+
+
 def data_visualization_menu(students):
     while True:
         print("\n--- DATA VISUALIZATION ---")
         print("1. Student Study Hours - Line Chart")
         print("2. Display Student Study Hours - Bar Chart")
         print("3.Display Student study Hours - pie chart")
-        print("4.Back to Main Menu")
+        print("4.student_study_hours_Histogram_chart(students)")
+        print("5.Back to Main Menu")
 
         choice = input("\nEnter your choice: ").strip()
 
@@ -626,17 +646,14 @@ def data_visualization_menu(students):
             student_study_hours_line_chart(students)
         elif choice == "2":
             student_study_hours_bar_chart(students)
-
         elif choice=="3":
-
             pie_chart(students)
         elif choice=="4":
+            student_study_hours_histogram(students)
+        elif choice=="5":
             break
-
-
-
         else:
-            print("Invalid choice! Please select 1 or 2.")
+            print("Invalid choice! Please select 1 to 5.")
 
 
 # Class Summary and Reports submenu
